@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Ansh Pratap Singh Tomar - Open Source Contributor">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#110b29"/>
+    </linearGradient>
+    <linearGradient id="neonText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4">
+        <animate attributeName="stop-color" values="#00f5d4;#38bdf8;#a855f7;#ec4899;#00f5d4" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#a855f7;#ec4899;#00f5d4;#38bdf8" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#ec4899;#00f5d4;#38bdf8;#a855f7" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f5d4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1184" height="324" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+
+    <!-- Ambient Glowing Orbs -->
+    <circle cx="200" cy="90" r="190" fill="url(#orb1)">
+      <animate attributeName="cx" values="180;280;180" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80;140;80" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="240" r="220" fill="url(#orb2)">
+      <animate attributeName="cx" values="1000;890;1000" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="250;170;250" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Neural Network Lines -->
+    <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+      <path d="M 90 270 Q 220 190 360 250 T 680 210 T 1060 260" stroke-dasharray="6 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="3s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 120 75 Q 340 130 560 70 T 940 110 T 1130 60" stroke="#a855f7" stroke-opacity="0.22" stroke-dasharray="8 8">
+        <animate attributeName="stroke-dashoffset" from="0" to="64" dur="4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Floating Particles -->
+    <g fill="#00f5d4">
+      <circle cx="140" cy="210" r="2.5" opacity="0.8">
+        <animate attributeName="cy" values="210;165;210" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="310" cy="80" r="2" fill="#a855f7" opacity="0.7">
+        <animate attributeName="cy" values="80;120;80" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="890" cy="70" r="2.8" fill="#38bdf8" opacity="0.8">
+        <animate attributeName="cy" values="70;115;70" dur="4.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1060" cy="220" r="2.5" fill="#ec4899" opacity="0.8">
+        <animate attributeName="cy" values="220;170;220" dur="3.9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Horizontal Radar Scanline -->
+    <rect x="0" y="0" width="1200" height="44" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-50;360" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Holographic Corner Brackets -->
+    <g stroke="#00f5d4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85">
+      <path d="M 28 58 L 28 28 L 58 28"/>
+      <path d="M 1142 28 L 1172 28 L 1172 58"/>
+      <path d="M 28 282 L 28 312 L 58 312"/>
+      <path d="M 1142 312 L 1172 312 L 1172 282"/>
+    </g>
+
+    <!-- Top Live Status Pill -->
+    <g transform="translate(465, 42)">
+      <rect x="0" y="0" width="270" height="28" rx="14" fill="#0f172a" stroke="#00f5d4" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4.5" fill="#00f5d4">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="4;5.5;4" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">OPEN-SOURCE · BANGALORE, IN</text>
+    </g>
+
+    <!-- Main Glowing Title -->
+    <text x="600" y="152" text-anchor="middle" fill="url(#neonText)" filter="url(#glow)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="2.5">
+      ANSH PRATAP SINGH TOMAR
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="198" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18.5" font-weight="600" letter-spacing="0.8">
+      AI Systems  ·  Rust &amp; Python Engineering  ·  Full-Stack Builder
+    </text>
+
+    <!-- Animated Command Bar -->
+    <g transform="translate(220, 232)">
+      <rect x="0" y="0" width="760" height="44" rx="10" fill="#090d1a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text x="22" y="27" fill="#00f5d4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">$&gt;</text>
+      <text x="50" y="27" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+        shipping fixes to <tspan fill="#76b900" font-weight="700">NVIDIA</tspan> · <tspan fill="#38bdf8" font-weight="700">Unsloth AI</tspan> · <tspan fill="#ec4899" font-weight="700">Apache Airflow</tspan> · <tspan fill="#f97316" font-weight="700">Rusty Teams</tspan>
+      </text>
+      <rect x="730" y="14" width="9" height="17" fill="#00f5d4">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Outer Neon Border -->
+  <rect x="8" y="8" width="1184" height="324" rx="20" fill="none" stroke="url(#neonText)" stroke-width="1.6" stroke-opacity="0.55"/>
+</svg>
