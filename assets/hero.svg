@@ -1,85 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ansh Pratap Singh Tomar">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ansh Pratap Singh Tomar - Spider-Man Swinging">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#130d18"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#58a6ff">
-        <animate attributeName="stop-color" values="#58a6ff;#bc8cff;#39d353;#58a6ff" dur="9s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#bc8cff">
-        <animate attributeName="stop-color" values="#bc8cff;#39d353;#58a6ff;#bc8cff" dur="9s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#39d353">
-        <animate attributeName="stop-color" values="#39d353;#58a6ff;#bc8cff;#39d353" dur="9s" repeatCount="indefinite"/>
-      </stop>
+    <linearGradient id="spideyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2a55"/>
+      <stop offset="50%" stop-color="#f0f6fc"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
     </linearGradient>
-    <radialGradient id="glowSpot" cx="50%" cy="48%" r="48%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#bc8cff" stop-opacity="0.06"/>
+    <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2a55" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="frame">
-      <rect x="0" y="0" width="1200" height="280" rx="14"/>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="320" rx="14"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="280" fill="url(#bg)"/>
-    <ellipse cx="600" cy="135" rx="480" ry="130" fill="url(#glowSpot)">
-      <animate attributeName="rx" values="460;540;460" dur="8s" repeatCount="indefinite"/>
-    </ellipse>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle cx="340" cy="140" r="240" fill="url(#redGlow)"/>
+    <circle cx="860" cy="160" r="240" fill="url(#cyanGlow)"/>
 
-    <!-- Subtle kinetic wave layers -->
-    <path fill="none" stroke="url(#accent)" stroke-width="1.6" stroke-opacity="0.35">
-      <animate attributeName="d" dur="8s" repeatCount="indefinite"
-        values="M0,195 C220,145 420,245 640,190 C860,135 1020,225 1200,175;
-                M0,175 C240,235 440,135 660,195 C880,245 1040,150 1200,195;
-                M0,195 C220,145 420,245 640,190 C860,135 1020,225 1200,175"/>
-    </path>
-    <path fill="none" stroke="#58a6ff" stroke-width="1.1" stroke-opacity="0.22">
-      <animate attributeName="d" dur="6s" repeatCount="indefinite"
-        values="M0,210 C280,245 500,165 760,215 C960,250 1080,180 1200,205;
-                M0,200 C260,165 520,245 740,195 C960,150 1100,225 1200,190;
-                M0,210 C280,245 500,165 760,215 C960,250 1080,180 1200,205"/>
-    </path>
-    <path fill="none" stroke="#bc8cff" stroke-width="0.9" stroke-opacity="0.18">
-      <animate attributeName="d" dur="10s" repeatCount="indefinite"
-        values="M0,85 C300,50 540,120 820,75 C1000,45 1120,105 1200,70;
-                M0,70 C280,115 560,40 840,90 C1020,120 1120,55 1200,85;
-                M0,85 C300,50 540,120 820,75 C1000,45 1120,105 1200,70"/>
-    </path>
-
-    <!-- Minimal floating dots -->
-    <g fill="#8b949e">
-      <circle cx="170" cy="68" r="1.5" opacity="0.45">
-        <animate attributeName="cy" values="68;52;68" dur="6s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="1010" cy="76" r="1.8" fill="#58a6ff" opacity="0.55">
-        <animate attributeName="cy" values="76;94;76" dur="5s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="920" cy="225" r="1.5" fill="#bc8cff" opacity="0.5">
-        <animate attributeName="cy" values="225;208;225" dur="7s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="260" cy="230" r="1.5" fill="#39d353" opacity="0.45">
-        <animate attributeName="cy" values="230;212;230" dur="5.5s" repeatCount="indefinite"/>
-      </circle>
+    <!-- Subtle Corner Spider Webs -->
+    <g stroke="#30363d" stroke-width="1" fill="none" opacity="0.55">
+      <path d="M0,0 L160,90 M0,0 L110,145 M0,0 L50,175 M0,0 L185,35"/>
+      <path d="M40,0 Q35,35 0,42 M85,0 Q75,70 0,88 M135,0 Q115,105 0,138"/>
+      <path d="M1200,0 L1040,90 M1200,0 L1090,145 M1200,0 L1150,175 M1200,0 L1015,35"/>
+      <path d="M1160,0 Q1165,35 1200,42 M1115,0 Q1125,70 1200,88 M1065,0 Q1085,105 1200,138"/>
     </g>
 
-    <!-- Crisp Minimal Typography -->
-    <text x="600" y="132" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">
+    <!-- Subtle City Skyline Silhouette -->
+    <path d="M0,320 L0,270 L42,270 L42,245 L88,245 L88,278 L130,278 L130,230 L175,230 L175,265 L220,265 L220,250 L265,250 L265,282 L320,282 L320,238 L370,238 L370,272 L430,272 L430,255 L480,255 L480,284 L540,284 L540,242 L590,242 L590,274 L650,274 L650,248 L705,248 L705,280 L765,280 L765,232 L815,232 L815,268 L875,268 L875,252 L930,252 L930,282 L985,282 L985,236 L1040,236 L1040,270 L1100,270 L1100,246 L1155,246 L1155,274 L1200,274 L1200,320 Z" fill="#161b22" opacity="0.75"/>
+
+    <!-- Chromatic Spider-Verse Name -->
+    <text x="603" y="150" text-anchor="middle" fill="#00e5ff" opacity="0.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="-0.6">
+      Ansh Pratap Singh Tomar
+    </text>
+    <text x="597" y="148" text-anchor="middle" fill="#ff2a55" opacity="0.55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="-0.6">
+      Ansh Pratap Singh Tomar
+    </text>
+    <text x="600" y="149" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="-0.6">
       Ansh Pratap Singh Tomar
     </text>
 
-    <!-- Animated subtle underline -->
-    <rect x="490" y="150" width="220" height="2.5" rx="1.25" fill="url(#accent)">
-      <animate attributeName="width" values="140;260;140" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="x" values="530;470;530" dur="6s" repeatCount="indefinite"/>
-    </rect>
-
-    <text x="600" y="184" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" letter-spacing="2">
-      SYSTEMS · WEB · RUST · PYTHON · BANGALORE
+    <text x="600" y="186" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="2.2">
+      SYSTEMS · WEB · BANGALORE
     </text>
+
+    <!-- Swinging Spider-Man #1 (Left to Right across the whole banner) -->
+    <g>
+      <animateMotion dur="6.5s" repeatCount="indefinite" rotate="auto"
+        path="M -60,85 Q 300,235 600,115 T 1260,80"/>
+      <!-- Web strand shooting up-right -->
+      <line x1="12" y1="-8" x2="85" y2="-190" stroke="#e6edf3" stroke-width="1.8" stroke-opacity="0.85"/>
+      <!-- Spider-Man vector figure -->
+      <g transform="translate(-18, -18) scale(0.95)">
+        <!-- Back leg -->
+        <path d="M12,24 L2,33 L7,37 L16,28 Z" fill="#1f2937" stroke="#0d1117" stroke-width="1"/>
+        <!-- Front bent leg -->
+        <path d="M22,23 L30,31 L24,36 L17,27 Z" fill="#e11d48" stroke="#0d1117" stroke-width="1"/>
+        <!-- Torso -->
+        <ellipse cx="18" cy="19" rx="7" ry="9" transform="rotate(28 18 19)" fill="#e11d48" stroke="#0d1117" stroke-width="1.2"/>
+        <path d="M13,18 L21,23 L17,27 L11,22 Z" fill="#1e3a8a"/>
+        <!-- Extended web-shooting arm -->
+        <path d="M21,13 L33,4 L35,7 L23,16 Z" fill="#e11d48" stroke="#0d1117" stroke-width="1"/>
+        <!-- Trailing arm -->
+        <path d="M13,15 L4,19 L6,22 L15,18 Z" fill="#1e3a8a" stroke="#0d1117" stroke-width="1"/>
+        <!-- Head / Mask -->
+        <circle cx="24" cy="11" r="6.5" fill="#e11d48" stroke="#0d1117" stroke-width="1.2"/>
+        <!-- Expressive White Eyes -->
+        <path d="M22,9 L27,8 L25,12 Z" fill="#ffffff"/>
+        <path d="M26,11 L30,10 L28,13 Z" fill="#ffffff"/>
+      </g>
+    </g>
+
+    <!-- Swinging Spider-Man #2 (Right to Left, lower arc) -->
+    <g>
+      <animateMotion dur="8s" begin="2.5s" repeatCount="indefinite"
+        path="M 1260,220 Q 880,95 600,225 T -60,210"/>
+      <line x1="-10" y1="-8" x2="-75" y2="-185" stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.7"/>
+      <g transform="translate(18, -16) scale(-0.85, 0.85)">
+        <path d="M12,24 L2,33 L7,37 L16,28 Z" fill="#1f2937" stroke="#0d1117" stroke-width="1"/>
+        <path d="M22,23 L30,31 L24,36 L17,27 Z" fill="#e11d48" stroke="#0d1117" stroke-width="1"/>
+        <ellipse cx="18" cy="19" rx="7" ry="9" transform="rotate(28 18 19)" fill="#e11d48" stroke="#0d1117" stroke-width="1.2"/>
+        <path d="M21,13 L33,4 L35,7 L23,16 Z" fill="#e11d48" stroke="#0d1117" stroke-width="1"/>
+        <circle cx="24" cy="11" r="6.5" fill="#e11d48" stroke="#0d1117" stroke-width="1.2"/>
+        <path d="M22,9 L27,8 L25,12 Z" fill="#ffffff"/>
+        <path d="M26,11 L30,10 L28,13 Z" fill="#ffffff"/>
+      </g>
+    </g>
   </g>
 </svg>

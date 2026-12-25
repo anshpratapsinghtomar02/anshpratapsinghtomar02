@@ -1,15 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Animated Footer Wave">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Spider-Man Footer">
   <defs>
-    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+    <linearGradient id="fw" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2a55" stop-opacity="0.45"/>
       <stop offset="50%" stop-color="#bc8cff" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#39d353" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.45"/>
     </linearGradient>
   </defs>
-  <path fill="url(#fGrad)">
-    <animate attributeName="d" dur="7s" repeatCount="indefinite"
-      values="M0,36 C260,6 520,66 780,36 C980,14 1100,52 1200,32 L1200,72 L0,72 Z;
-              M0,28 C280,62 540,10 800,40 C1000,62 1110,16 1200,38 L1200,72 L0,72 Z;
-              M0,36 C260,6 520,66 780,36 C980,14 1100,52 1200,32 L1200,72 L0,72 Z"/>
+
+  <rect width="1200" height="110" fill="#0d1117"/>
+
+  <path fill="url(#fw)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,65 C280,25 560,95 860,55 C1020,35 1120,75 1200,55 L1200,110 L0,110 Z;
+              M0,50 C300,90 580,25 880,68 C1040,90 1120,35 1200,62 L1200,110 L0,110 Z;
+              M0,65 C280,25 560,95 860,55 C1020,35 1120,75 1200,55 L1200,110 L0,110 Z"/>
   </path>
+
+  <!-- Hanging upside-down Spider-Man swinging gently -->
+  <g transform="translate(600, 0)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-12 0 0; 12 0 0; -12 0 0" dur="3.6s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="0" y2="38" stroke="#e6edf3" stroke-width="1.6"/>
+      <ellipse cx="0" cy="48" rx="6" ry="9" fill="#e11d48" stroke="#0d1117" stroke-width="1.2"/>
+      <circle cx="0" cy="62" r="6" fill="#e11d48" stroke="#0d1117" stroke-width="1.2"/>
+      <path d="M-4,61 L-1,63 L-3,65 Z" fill="#ffffff"/>
+      <path d="M4,61 L1,63 L3,65 Z" fill="#ffffff"/>
+    </g>
+  </g>
 </svg>
