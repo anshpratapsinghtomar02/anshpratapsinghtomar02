@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ansh Pratap Singh Tomar">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff">
+        <animate attributeName="stop-color" values="#58a6ff;#bc8cff;#39d353;#58a6ff" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#bc8cff">
+        <animate attributeName="stop-color" values="#bc8cff;#39d353;#58a6ff;#bc8cff" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#39d353">
+        <animate attributeName="stop-color" values="#39d353;#58a6ff;#bc8cff;#39d353" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glowSpot" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#bc8cff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1200" height="280" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <ellipse cx="600" cy="135" rx="480" ry="130" fill="url(#glowSpot)">
+      <animate attributeName="rx" values="460;540;460" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Subtle kinetic wave layers -->
+    <path fill="none" stroke="url(#accent)" stroke-width="1.6" stroke-opacity="0.35">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,195 C220,145 420,245 640,190 C860,135 1020,225 1200,175;
+                M0,175 C240,235 440,135 660,195 C880,245 1040,150 1200,195;
+                M0,195 C220,145 420,245 640,190 C860,135 1020,225 1200,175"/>
+    </path>
+    <path fill="none" stroke="#58a6ff" stroke-width="1.1" stroke-opacity="0.22">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,210 C280,245 500,165 760,215 C960,250 1080,180 1200,205;
+                M0,200 C260,165 520,245 740,195 C960,150 1100,225 1200,190;
+                M0,210 C280,245 500,165 760,215 C960,250 1080,180 1200,205"/>
+    </path>
+    <path fill="none" stroke="#bc8cff" stroke-width="0.9" stroke-opacity="0.18">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,85 C300,50 540,120 820,75 C1000,45 1120,105 1200,70;
+                M0,70 C280,115 560,40 840,90 C1020,120 1120,55 1200,85;
+                M0,85 C300,50 540,120 820,75 C1000,45 1120,105 1200,70"/>
+    </path>
+
+    <!-- Minimal floating dots -->
+    <g fill="#8b949e">
+      <circle cx="170" cy="68" r="1.5" opacity="0.45">
+        <animate attributeName="cy" values="68;52;68" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1010" cy="76" r="1.8" fill="#58a6ff" opacity="0.55">
+        <animate attributeName="cy" values="76;94;76" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="920" cy="225" r="1.5" fill="#bc8cff" opacity="0.5">
+        <animate attributeName="cy" values="225;208;225" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="260" cy="230" r="1.5" fill="#39d353" opacity="0.45">
+        <animate attributeName="cy" values="230;212;230" dur="5.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Crisp Minimal Typography -->
+    <text x="600" y="132" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">
+      Ansh Pratap Singh Tomar
+    </text>
+
+    <!-- Animated subtle underline -->
+    <rect x="490" y="150" width="220" height="2.5" rx="1.25" fill="url(#accent)">
+      <animate attributeName="width" values="140;260;140" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="530;470;530" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="600" y="184" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" letter-spacing="2">
+      SYSTEMS · WEB · RUST · PYTHON · BANGALORE
+    </text>
+  </g>
+</svg>

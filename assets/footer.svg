@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#bc8cff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fGrad)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,36 C260,6 520,66 780,36 C980,14 1100,52 1200,32 L1200,72 L0,72 Z;
+              M0,28 C280,62 540,10 800,40 C1000,62 1110,16 1200,38 L1200,72 L0,72 Z;
+              M0,36 C260,6 520,66 780,36 C980,14 1100,52 1200,32 L1200,72 L0,72 Z"/>
+  </path>
+</svg>
